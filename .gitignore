@@ -1,0 +1,18 @@
+# Data (never commit)
+data/
+*.parquet
+*.csv
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+.env
